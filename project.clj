@@ -9,10 +9,10 @@
 
   :source-paths ["src"]
 
-  :profiles {:dev {:dependencies [[org.clojure/clojure "1.12.3"]
-                                  [org.clojure/clojurescript "1.11.132"]
+  :profiles {:dev {:dependencies [[org.clojure/clojure "1.12.8"]
+                                  [org.clojure/clojurescript "1.12.145"]
 
-                                  [reagent "2.0.0"]
+                                  [reagent "2.0.1"]
 
                                   [frankiesardo/linked "1.3.0" :scope "test"]]
                    :source-paths ["example-src/cljs"]
